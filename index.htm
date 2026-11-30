@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cataratas do Iguaçu - Beleza Natural do Paraná</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  header {
+    background-color: lightblue;
+    padding: 20px;
+  }
+  nav {
+    background-color: lightgray;
+    padding: 15px;
+  }
+  main {
+    background-color: white;
+    padding: 20px;
+    min-height: 200px;
+  }
+</style>
+</head>
+<body>
+
+<header id="cabecalho">
+  <!-- O título H1 será criado pelo JavaScript -->
+</header>
+
+<nav id="menu">
+  <a href="#">Curiosidade</a>
+</nav>
+
+<main id="conteudo">
+  <!-- O JavaScript criará os elementos aqui -->
+</main>
+
+<script>
+  // 1. SELECIONAR ELEMENTOS PRINCIPAIS
+  const body = document.body;
+  const header = document.getElementById("cabecalho");
+  const nav = document.getElementById("menu");
+  const main = document.getElementById("conteudo");
+
+  // 2. MODIFICAR O CSS (TROCAR CORES DE FUNDO E CENTRALIZAR ELEMENTOS)
+  body.style.backgroundColor = "#e8f5e9"; // Fundo verde claro suave
+  body.style.color = "#1b5e20";
+
+  header.style.backgroundColor = "#2e7d32"; // Verde escuro no cabeçalho
+  header.style.color = "white";
+  header.style.textAlign = "center"; // Centraliza o texto do header
+
+  nav.style.backgroundColor = "#a5d6a7"; // Verde médio no menu
+  nav.style.textAlign = "center"; // Centraliza os links do menu
+
+  main.style.backgroundColor = "#ffffff";
+  main.style.maxWidth = "800px";
+  main.style.margin = "20px auto"; // Centraliza o bloco main na tela
+  main.style.borderRadius = "10px";
+  main.style.boxShadow = "0 4px 8px rgba(0,0,0,0.1)";
+  main.style.textAlign = "center"; // Centraliza textos e imagens dentro do main
+
+  // 3. CRIAR O TÍTULO PRINCIPAL (H1) NO HEADER
+  const tituloPrincipal = document.createElement("h1");
+  tituloPrincipal.textContent = "Cataratas do Iguaçu";
+  header.appendChild(tituloPrincipal);
+
+  // 4. CRIAR O PRIMEIRO SUBTÍTULO E PARÁGRAFO
+  const titulo1 = document.createElement("h2");
+  titulo1.textContent = "Localizadas no Parque Nacional do Iguaçu";
+  main.appendChild(titulo1);
+
+  const paragrafo1 = document.createElement("p");
+  paragrafo1.textContent = "Formam uma das Sete Maravilhas Naturais do Mundo.";
+  main.appendChild(paragrafo1);
+
+  const imagem1 = document.createElement("img");
+  imagem1.src = "https://iguassu.com.br/wp-content/uploads/2024/08/Por-do-Sol-nas-Cataratas-Creditos-Nilmar-Fernando-Urbia-Cataratas-%E2%80%93-Parque-Nacional-do-Iguacu-scaled.jpg";
+  imagem1.alt = "Pôr do sol nas Cataratas do Iguaçu";
+  imagem1.style.width = "100%";
+  imagem1.style.maxWidth = "700px";
+  imagem1.style.borderRadius = "8px";
+  main.appendChild(imagem1);
+
+  // 5. CRIAR O SEGUNDO SUBTÍTULO E LISTA ORDENADA
+  const titulo2 = document.createElement("h2");
+  titulo2.textContent = "Principais Destaques da Beleza Natural";
+  main.appendChild(titulo2);
+
+  const lista = document.createElement("ol");
+  lista.style.display = "inline-block"; // Mantém a lista centralizada sem desalinhar os números
+  lista.style.textAlign = "left";
+
+  const item1 = document.createElement("li");
+  item1.textContent = "As Quedas e a Grandeza";
+  lista.appendChild(item1);
+
+  const item2 = document.createElement("li");
+  item2.textContent = "Garganta do Diabo";
+  lista.appendChild(item2);
+
+  const item3 = document.createElement("li");
+  item3.textContent = "Mata Atlântica Preservada";
+  lista.appendChild(item3);
+
+  main.appendChild(lista);
+
+  // 6. CRIAR O TERCEIRO SUBTÍTULO, PARÁGRAFOS E IMAGEM
+  const titulo3 = document.createElement("h2");
+  titulo3.textContent = "Lado Brasileiro vs. Lado Argentino";
+  main.appendChild(titulo3);
+
+  const paragrafo2 = document.createElement("p");
+  paragrafo2.textContent = "O lado brasileiro (no Paraná) é famoso por oferecer a melhor vista panorâmica e frontal de todo o conjunto de quedas.";
+  main.appendChild(paragrafo2);
+
+  const paragrafo3 = document.createElement("p");
+  paragrafo3.textContent = "O lado argentino (Parque Nacional Iguazú) permite uma experiência mais imersiva, com passarelas que chegam bem perto da beirada das quedas e da Garganta do Diabo.";
+  main.appendChild(paragrafo3);
+
+  const imagem2 = document.createElement("img");
+  imagem2.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB5IsWG8mUP7h-DatbpB8fUUAv6hx1BH8RWyJFzdKucA9C1rfgKW4icOXI&s=10";
+  imagem2.alt = "Lado Brasileiro vs. Lado Argentino";
+  imagem2.style.width = "100%";
+  imagem2.style.maxWidth = "700px";
+  imagem2.style.borderRadius = "8px";
+  main.appendChild(imagem2);
+
+  // 7. CRIAR O QUARTO SUBTÍTULO E IMAGEM
+  const titulo4 = document.createElement("h2");
+  titulo4.textContent = "Garganta do Diabo";
+  main.appendChild(titulo4);
+
+  const imagem3 = document.createElement("img");
+  imagem3.src = "https://blog.livareviagens.com.br/wp-content/uploads/2025/06/Garganta-do-Diabo-3.webp";
+  imagem3.alt = "Garganta do Diabo";
+  imagem3.style.width = "100%";
+  imagem3.style.maxWidth = "700px";
+  imagem3.style.borderRadius = "8px";
+  main.appendChild(imagem3);
+</script>
+
+</body>
+</html>
